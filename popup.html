@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RoughDraft</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header class="header">
+      <img class="logo" src="icons/icon48.png" alt="" width="36" height="36">
+      <div class="header-text">
+        <h1>RoughDraft</h1>
+        <p class="tagline">Type it rough. Send it professional.</p>
+      </div>
+    </header>
+
+    <div class="status-row" id="status-row">
+      <span class="dot" id="status-dot" aria-hidden="true"></span>
+      <span class="status-text" id="status-text">No key saved yet</span>
+      <span class="key-mask" id="key-mask" hidden></span>
+    </div>
+
+    <form id="key-form" class="key-form" novalidate>
+      <label for="api-key">Gemini API key</label>
+      <div class="input-wrap">
+        <input
+          id="api-key"
+          type="password"
+          name="api-key"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="Paste your Gemini API key"
+        >
+        <button
+          id="toggle-key"
+          type="button"
+          class="toggle-btn"
+          aria-label="Show API key"
+          aria-pressed="false"
+        >Show</button>
+      </div>
+      <button id="save-btn" type="submit" class="save-btn">Save</button>
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+    </form>
+
+    <hr class="divider">
+
+    <section class="steps" aria-label="How to use RoughDraft">
+      <ol>
+        <li>Get a free key from <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a></li>
+        <li>Paste it here and save.</li>
+        <li>Open Gmail compose and click RoughDraft.</li>
+      </ol>
+    </section>
+
+    <p class="privacy">Your key stays in this browser. It is only sent to Google Gemini.</p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
