@@ -1,0 +1,15 @@
+
+.env
+
+*.key
+
+node_modules/
+
+roughdraft.zip
+
+*.zip
+
+.DS_Store
+
+Thumbs.db
+
